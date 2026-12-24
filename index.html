@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayush Bantawa</title>
+<meta name="claude:search" content="A one-page portfolio and CV for a Computer Science student, with projects told as problem, tools and outcome, a skills table, work history and contact links. Dark, IBM-inspired layout with blue geometric blocks.">
+<meta name="description" content="Computer Science student at Kingston University London, graduating in 2027. Projects, skills and CV.">
+<meta property="og:title" content="Ayush Bantawa">
+<meta property="og:description" content="Projects, skills and CV of a Computer Science student graduating in 2027.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#161616">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
+  <a class="name" href="#top">Ayush Bantawa</a>
+  <div>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#cv">CV</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+  <!-- The homepage. Case studies replace it when one is open. -->
+  <div id="home">
+    <header class="hero" id="top">
+      <div class="hero-text">
+        <h1>Ayush <br>Bantawa</h1>
+        <p>I build software one sound block at a time. Graduating in 2027, open to software, data, systems and IT roles.</p>
+        <div class="buttons">
+          <a class="button" href="#work">See my work</a>
+          <a class="button outline" href="#cv">Read my CV</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <button type="button" id="shuffle">Rearrange the blocks</button>
+        <div class="blocks" id="blocks" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <section class="facts" aria-label="In numbers">
+      <div class="light"><b id="project-count">4</b><span>projects, finished and in progress</span></div>
+      <div class="pale"><b>4</b><span>people in the team I led</span></div>
+      <div class="dark"><b>2022</b><span>the year I started working part-time</span></div>
+      <div class="blue"><b>2027</b><span>graduating in May</span></div>
+    </section>
+
+    <!-- Projects come from js/projects.js -->
+    <section id="work">
+      <h2 class="pad">Selected work</h2>
+      <div id="projects"></div>
+      <noscript><p class="pad">Projects need JavaScript to show here. You can also see them on <a href="https://github.com/Tawaaaaa">GitHub</a>.</p></noscript>
+    </section>
+
+    <!-- The table is built from the skills listed in js/projects.js -->
+    <section id="skills" class="white pad">
+      <h2>Every skill, with proof</h2>
+      <p class="lead">Each one is matched to where I used it.</p>
+      <div id="matrix"></div>
+    </section>
+
+    <section id="cv" class="pad">
+      <div class="cv-head">
+        <h2>Curriculum vitae</h2>
+        <button type="button" class="button" id="print">Save CV as PDF</button>
+      </div>
+
+      <!-- To add a row, copy one block from <article> to </article>. -->
+      <article>
+        <p>Sep 2024 to May 2027</p>
+        <div>
+          <h3>BSc (Hons) Computer Science</h3>
+          <p>Kingston University London. Final year modules: Programming III (Patterns and Algorithms), Advanced Data Modelling, Software Development Practice, and the Final Year Project. Earlier modules include Object-Oriented Programming, Data Structures and Algorithms, Database Management Systems, and Computer Systems and Networks.</p>
+        </div>
+      </article>
+      <article>
+        <p>2022 to present</p>
+        <div>
+          <h3>Part-time crew, McDonald's</h3>
+          <p>Working shifts alongside a full-time degree: reliable, calm under pressure and part of a team that depends on each other.</p>
+        </div>
+      </article>
+      <article>
+        <p>University project</p>
+        <div>
+          <h3>Team lead, GameHub</h3>
+          <p>Led a four-person team through sprint planning and milestones, then presented the finished prototype to faculty. When a teammate was away for a couple of weeks, reshared the work so the project stayed on track.</p>
+        </div>
+      </article>
+      <article>
+        <p>Certificate</p>
+        <div>
+          <h3>AMD AI Academy</h3>
+          <p>Completed the MCP agent lab and assessment. <a href="https://www.linkedin.com/in/ayush-bantawa-">See it on LinkedIn</a></p>
+        </div>
+      </article>
+      <article>
+        <p>Societies</p>
+        <div>
+          <h3>Volleyball and Book Club</h3>
+          <p>Member of both, helping to organise events.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="about" class="light">
+      <div class="about-art" id="about-art"></div>
+      <div class="about-text">
+        <h2>About me</h2>
+        <p class="lead">I grew up building PCs, taking them apart again, and playing games almost every day. Wanting to know what was going on inside them is what led me to software.</p>
+        <p>Technology can support people or it can hurt them, and the difference is in how it gets built. I think it is our best chance of moving forward as a society. I want to be on a team making the kind that helps, and that still matters years from now.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- An open case study is drawn here -->
+  <div id="case" hidden></div>
+</main>
+
+<footer id="contact" class="blue pad">
+  <h2>Let's build something.</h2>
+  <div>
+    <a href="mailto:ayushbantawa004@gmail.com">ayushbantawa004@gmail.com</a>
+    <a href="https://www.linkedin.com/in/ayush-bantawa-" data-print="linkedin.com/in/ayush-bantawa-">LinkedIn</a>
+    <a href="https://github.com/Tawaaaaa" data-print="github.com/Tawaaaaa">GitHub</a>
+  </div>
+</footer>
+
+<script src="js/projects.js"></script>
+<script src="js/art.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
